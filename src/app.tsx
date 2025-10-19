@@ -1,5 +1,6 @@
 import { Suspense, type Component } from 'solid-js';
 import { A, useLocation } from '@solidjs/router';
+import ExploreMenu from './components/ExploreMenu';
 
 const App: Component = (props: { children: Element }) => {
   const location = useLocation();
@@ -32,6 +33,10 @@ const App: Component = (props: { children: Element }) => {
               readOnly
               value={location.pathname}
             />
+          </li>
+
+          <li class="py-2 px-4">
+            <ExploreMenu />
           </li>
         </ul>
       </nav>
