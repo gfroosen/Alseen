@@ -70,9 +70,10 @@ export default function ExploreMenu() {
             <button
               type="button"
               onClick={() => setIsMenuOpen(false)}
-              class="w-full text-left px-4 py-3 hover:bg-slate-100 transition-colors duration-150 text-slate-700"
+              class="w-full text-left px-4 py-3 hover:bg-slate-100 transition-colors duration-150 text-slate-700 flex items-center gap-2"
             >
-              Projects
+              <span class="w-2 h-2 rounded-full bg-slate-700"></span>
+              About
             </button>
           </div>
         </Show>
